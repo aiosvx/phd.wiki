@@ -4,8 +4,7 @@
 
 Neuralangelo
 
-[Nvidia AI produces 3D models from 2D videos, 3D printing applications forthcoming? - 3D Printing Industry](https://3dprintingindustry.com
-/news/nvidia-ai-produces-3d-models-from-2d-videos-3d-printing-applications-forthcoming-222532/)
+[Nvidia AI produces 3D models from 2D videos, 3D printing applications forthcoming? - 3D Printing Industry](https://3dprintingindustry.com/news/nvidia-ai-produces-3d-models-from-2d-videos-3d-printing-applications-forthcoming-222532/)
 
 [Neuralangelo: High-Fidelity Neural Surface Reconstruction](https://research.nvidia.com/labs/dir/neuralangelo/)
 
